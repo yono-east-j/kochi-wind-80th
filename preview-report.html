@@ -1,0 +1,1359 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>【開催レポート】創立80周年記念文化祭「東風祭（KOCHISAI）」｜さいたま市立与野東中学校</title>
+  <style>
+    :root {
+      --primary: #1b4f8a;
+      --primary-light: #e8f2fc;
+      --accent: #e67e22;
+      --accent-soft: #fff5eb;
+      --gold: #d4a017;
+      --text: #2c3440;
+      --text-muted: #606c7a;
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --border: #e3e8ef;
+      --radius: 14px;
+      --shadow: 0 4px 16px rgba(20, 45, 85, 0.06);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.85;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ===== 関係者確認用・合言葉ロック画面（本番公開時は削除） ===== */
+    #auth-overlay {
+      position: fixed;
+      inset: 0;
+      background: linear-gradient(135deg, #123763 0%, #1f5c9e 100%);
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .auth-box {
+      background: #fff;
+      width: 100%;
+      max-width: 400px;
+      border-radius: 18px;
+      padding: 32px 26px;
+      text-align: center;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.28);
+    }
+    .auth-badge {
+      display: inline-block;
+      background: #fff3cd;
+      color: #856404;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .auth-box h1 {
+      font-size: 20px;
+      margin: 0 0 8px;
+      color: var(--primary);
+    }
+    .auth-box p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      margin: 0 0 20px;
+      line-height: 1.6;
+    }
+    .auth-input {
+      width: 100%;
+      padding: 13px 16px;
+      font-size: 16px;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 12px;
+      text-align: center;
+      letter-spacing: 0.1em;
+    }
+    .auth-input:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+    .auth-btn {
+      width: 100%;
+      padding: 13px;
+      font-size: 16px;
+      font-weight: 700;
+      color: #fff;
+      background: var(--primary);
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .auth-btn:active { opacity: 0.85; }
+    .auth-err {
+      color: #d63031;
+      font-size: 13px;
+      margin-top: 10px;
+      min-height: 18px;
+      font-weight: 600;
+    }
+
+    /* 関係者確認用トップバー（本番公開時は削除） */
+    .preview-banner {
+      background: #fff3cd;
+      color: #7c5800;
+      border-bottom: 1px solid #ffe08a;
+      font-size: 12.5px;
+      padding: 9px 14px;
+      text-align: center;
+      line-height: 1.5;
+      font-weight: 600;
+    }
+
+    /* ===== メインレイアウト ===== */
+    .site-header {
+      background: linear-gradient(135deg, #133c6e 0%, #1d5ca3 65%, #2b7bc4 100%);
+      color: #fff;
+      padding: 28px 18px 34px;
+      text-align: center;
+    }
+    .header-kicker {
+      display: inline-block;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.35);
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+    .site-header h1 {
+      margin: 0 auto;
+      max-width: 780px;
+      font-size: clamp(21px, 5vw, 31px);
+      line-height: 1.4;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
+    .header-meta {
+      margin-top: 12px;
+      font-size: 13.5px;
+      opacity: 0.92;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 16px 70px;
+    }
+
+    /* Topヒーロー写真 */
+    .hero-photo-wrap {
+      margin: -18px auto 22px;
+      background: #fff;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(15, 35, 70, 0.14);
+      border: 1px solid var(--border);
+    }
+    .hero-photo-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+      cursor: zoom-in;
+    }
+    .hero-caption {
+      padding: 10px 14px;
+      font-size: 13px;
+      color: var(--text-muted);
+      background: #fff;
+      text-align: center;
+    }
+
+    /* ジャンプ目次 */
+    .toc-box {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 18px 16px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      margin-bottom: 26px;
+      scroll-margin-top: 14px;
+    }
+    .toc-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--primary);
+      margin: 0 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .toc-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .toc-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 8px 13px;
+      background: var(--primary-light);
+      color: var(--primary);
+      text-decoration: none;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 700;
+      border: 1px solid #cde2f8;
+    }
+    .toc-chip:active { background: #d6e9fc; }
+
+    /* セクションカード */
+    .section-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 24px 18px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      margin-bottom: 24px;
+      scroll-margin-top: 14px;
+    }
+    @media (min-width: 640px) {
+      .section-card { padding: 32px 30px; }
+    }
+
+    .part-badge {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 11px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      letter-spacing: 0.04em;
+    }
+    .part-badge.accent { background: var(--accent); }
+    .part-badge.night { background: #1e293b; }
+
+    h2.sec-title {
+      margin: 0 0 16px;
+      font-size: clamp(19px, 4.5vw, 24px);
+      line-height: 1.4;
+      color: var(--primary);
+      border-bottom: 2px solid var(--primary-light);
+      padding-bottom: 10px;
+    }
+    h3.sub-title {
+      margin: 28px 0 12px;
+      font-size: clamp(17px, 4vw, 19.5px);
+      line-height: 1.45;
+      color: #163b66;
+      padding-left: 12px;
+      border-left: 4px solid var(--accent);
+    }
+    p { margin: 0 0 14px; }
+    .lead-note {
+      background: #f8fafd;
+      border-left: 3px solid var(--primary);
+      padding: 12px 14px;
+      border-radius: 0 8px 8px 0;
+      font-size: 14px;
+      color: var(--text-muted);
+      margin: 12px 0 18px;
+    }
+
+    /* 数字サマリーKPI */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 14px 0 20px;
+    }
+    @media (max-width: 520px) {
+      .kpi-grid { grid-template-columns: 1fr; }
+    }
+    .kpi-card {
+      background: linear-gradient(180deg, #f5f9ff 0%, #ffffff 100%);
+      border: 1px solid #d7e6f7;
+      border-radius: 12px;
+      padding: 14px 12px;
+      text-align: center;
+    }
+    .kpi-label { font-size: 12px; font-weight: 700; color: var(--text-muted); }
+    .kpi-num { font-size: 26px; font-weight: 900; color: var(--primary); line-height: 1.25; margin: 4px 0; }
+    .kpi-sub { font-size: 11.5px; color: var(--text-muted); }
+
+    /* ランキング棒グラフ */
+    .rank-list { list-style: none; padding: 0; margin: 12px 0 0; }
+    .rank-item { margin-bottom: 11px; }
+    .rank-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 4px;
+      gap: 8px;
+    }
+    .rank-val { color: var(--primary); white-space: nowrap; }
+    .rank-bar-bg {
+      height: 10px;
+      background: #edf2f7;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .rank-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #2b7bc4, #55a4eb);
+      border-radius: 999px;
+    }
+
+    /* ===== 写真レイアウト（軽量・美しく！） ===== */
+    .photo-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin: 14px 0 18px;
+    }
+    .photo-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 14px 0 18px;
+    }
+    @media (max-width: 540px) {
+      .photo-grid-3 { grid-template-columns: repeat(2, 1fr); }
+    }
+    .photo-figure {
+      margin: 0;
+      background: #f9fbfd;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      position: relative;
+    }
+    .photo-figure img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+      cursor: zoom-in;
+      background: #e9eff6;
+    }
+    .photo-figure.tall img {
+      aspect-ratio: 3 / 4;
+    }
+    .photo-figure.natural img {
+      aspect-ratio: auto;
+      object-fit: contain;
+    }
+    .photo-figure figcaption {
+      padding: 7px 9px;
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.45;
+      background: #fff;
+    }
+
+    /* 横スクロール・スライドアルバム（クリニック11枚、サポーター7枚、ウェルカム装飾など） */
+    .swipe-hint {
+      font-size: 12px;
+      color: var(--primary);
+      font-weight: 700;
+      margin: 8px 0 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .photo-strip {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+    .photo-strip .photo-figure {
+      flex: 0 0 74%;
+      max-width: 300px;
+      scroll-snap-align: start;
+    }
+    @media (min-width: 640px) {
+      .photo-strip .photo-figure { flex: 0 0 260px; }
+    }
+
+    /* 要ぼかしバッジ（確認用・本番時削除） */
+    .blur-badge {
+      position: absolute;
+      top: 7px;
+      left: 7px;
+      background: rgba(230, 126, 34, 0.92);
+      color: #fff;
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 5px;
+      pointer-events: none;
+      letter-spacing: 0.03em;
+    }
+
+    /* 動画プレーヤーカード */
+    .video-card {
+      background: #0f172a;
+      border-radius: 12px;
+      overflow: hidden;
+      margin: 16px 0 20px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.16);
+    }
+    .video-card video {
+      width: 100%;
+      max-height: 480px;
+      display: block;
+      background: #000;
+    }
+    .video-caption {
+      padding: 10px 14px;
+      color: #e2e8f0;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .video-caption strong { color: #fbbf24; }
+
+    /* 有志8団体リスト（丸数字のみ） */
+    .yushi-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 14px 0;
+    }
+    @media (min-width: 640px) {
+      .yushi-list { grid-template-columns: repeat(2, 1fr); }
+    }
+    .yushi-item {
+      background: #f9fbfe;
+      border: 1px solid #e1ebf5;
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .yushi-name {
+      font-weight: 800;
+      color: var(--primary);
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+    .yushi-desc {
+      font-size: 13.5px;
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    /* 箇条書き（・のみ） */
+    .clean-list {
+      padding-left: 1.25em;
+      margin: 10px 0 16px;
+    }
+    .clean-list li {
+      margin-bottom: 10px;
+      font-size: 15px;
+    }
+    .clean-list li strong { color: #163b66; }
+
+    /* トークセッション引用ボックス */
+    .talk-quote {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 10px 10px 0;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 14.5px;
+    }
+    .talk-summary {
+      background: #f0f6fc;
+      border: 1px solid #cde0f5;
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 20px 0 10px;
+      font-size: 14.5px;
+    }
+
+    /* note風 Instagramおしゃれリンクカード */
+    .ig-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: var(--text);
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+      position: relative;
+      overflow: hidden;
+    }
+    .ig-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 5px;
+      background: linear-gradient(180deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    }
+    .ig-icon {
+      flex: 0 0 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(45deg, #f09433, #dc2743, #bc1888);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 800;
+    }
+    .ig-body { flex: 1; min-width: 0; }
+    .ig-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: #c13584;
+      margin-bottom: 2px;
+    }
+    .ig-tag.check-flag {
+      background: #fff3cd;
+      color: #856404;
+      padding: 1px 7px;
+      border-radius: 4px;
+      margin-left: 6px;
+    }
+    .ig-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.4;
+      margin-bottom: 2px;
+    }
+    .ig-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .ig-arrow {
+      font-size: 18px;
+      color: #94a3b8;
+      font-weight: 700;
+    }
+
+    /* みんなの生の声カード */
+    .voice-group-label {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--primary);
+      margin: 18px 0 8px;
+    }
+    .voice-card {
+      background: #f9fbfd;
+      border: 1px solid #e2ebf4;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      font-size: 14.5px;
+      line-height: 1.75;
+    }
+    .voice-meta {
+      display: block;
+      text-align: right;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+    .more-voices { display: none; }
+    .more-voices.open { display: block; }
+    .toggle-btn {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      margin-top: 12px;
+      background: var(--primary-light);
+      color: var(--primary);
+      border: 1px solid #c5def7;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    /* 結びに */
+    .closing-box {
+      background: linear-gradient(180deg, #f3f8ff 0%, #ffffff 100%);
+      border: 1px solid #cfe2f7;
+    }
+    .footer-sign {
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* 右下フローティング「目次へ」ボタン（超軽量・GPU負荷ゼロ） */
+    .floating-toc-btn {
+      position: fixed;
+      right: 14px;
+      bottom: 18px;
+      z-index: 900;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 800;
+      padding: 11px 16px;
+      border-radius: 999px;
+      box-shadow: 0 5px 16px rgba(27, 79, 138, 0.35);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .floating-toc-btn:active { opacity: 0.85; }
+
+    /* 超軽量ライトボックス（写真タップで拡大確認） */
+    #lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.88);
+      z-index: 9998;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 16px;
+    }
+    #lightbox.show { display: flex; }
+    #lightbox img {
+      max-width: 100%;
+      max-height: 82vh;
+      border-radius: 8px;
+      object-fit: contain;
+    }
+    #lightbox-cap {
+      color: #fff;
+      font-size: 13.5px;
+      margin-top: 12px;
+      text-align: center;
+      max-width: 640px;
+    }
+    #lightbox-close {
+      position: absolute;
+      top: 14px;
+      right: 16px;
+      background: rgba(255,255,255,0.2);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      width: 40px;
+      height: 40px;
+      font-size: 22px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== 関係者確認用・合言葉ロック画面（本番公開時はここから削除） ===== -->
+<div id="auth-overlay">
+  <div class="auth-box">
+    <span class="auth-badge">🔒 関係者確認用テストページ</span>
+    <h1>東風祭 開催レポート（確認版）</h1>
+    <p>公開前の写真・文言確認用ページです。<br>共有された「合言葉」を入力してください。</p>
+    <input type="password" id="auth-pass" class="auth-input" placeholder="合言葉を入力" autocomplete="off">
+    <button type="button" class="auth-btn" onclick="checkPass()">ページを開く</button>
+    <div id="auth-err" class="auth-err"></div>
+  </div>
+</div>
+
+<div class="preview-banner">
+  🔒 【関係者確認用テストページ】掲載前のチェック用です（写真はタップで拡大できます／「要ぼかし確認」表示の画像は本番公開時にぼかし処理へ差し替えます）
+</div>
+<!-- ===== ここまで関係者確認用ブロック ===== -->
+
+<header class="site-header" id="top">
+  <span class="header-kicker">さいたま市立与野東中学校 創立80周年記念文化祭</span>
+  <h1>【開催レポート】笑顔と感動が咲き誇った奇跡の一日！<br>創立80周年記念文化祭「東風祭（KOCHISAI）」大盛況御礼</h1>
+  <div class="header-meta">2026年11月7日（土）開催 ｜ 創立80周年記念事業実行委員会</div>
+</header>
+
+<main class="container">
+
+  <!-- Topヒーロー集合写真 -->
+  <div class="hero-photo-wrap">
+    <img src="images/report_web/img_01_top.jpg" alt="第2部 全校生徒と宮崎早織先輩の全体集合写真" fetchpriority="high" decoding="async" onclick="openLightbox(this)">
+    <div class="hero-caption">第2部・宮崎早織先輩を中央に囲んだ、笑顔あふれる全体集合写真！</div>
+  </div>
+
+  <!-- ジャンプ目次 -->
+  <nav class="toc-box" id="toc" aria-label="レポート目次">
+    <div class="toc-title">📑 見たいコーナーへ 1タップでジャンプ！</div>
+    <div class="toc-grid">
+      <a href="#sec-numbers" class="toc-chip">📊 数字で振り返る</a>
+      <a href="#sec-part1" class="toc-chip">🎸 第1部：バンド・吹奏楽・有志</a>
+      <a href="#sec-culture" class="toc-chip">🧪 文化部・9組・地域企画</a>
+      <a href="#sec-clinic" class="toc-chip">🏀 小学生バスケクリニック</a>
+      <a href="#sec-part2" class="toc-chip">🎤 第2部：ダンス部・宮崎先輩</a>
+      <a href="#sec-hanabi" class="toc-chip">🎆 記念打ち上げ花火</a>
+      <a href="#sec-heroes" class="toc-chip">🤝 舞台裏のヒーローたち</a>
+      <a href="#sec-voices" class="toc-chip">💬 みんなの生の声</a>
+    </div>
+  </nav>
+
+  <!-- イントロダクション＆ウェルカム装飾 -->
+  <section class="section-card">
+    <p>澄み渡る秋晴れの青空のもと、2026年11月7日（土）、さいたま市立与野東中学校の創立80周年を記念する文化祭<strong>「東風祭（KOCHISAI）」</strong>が盛大に開催されました。</p>
+    <p>全校生徒、教職員、保護者、そして地域の方々がひとつになり、来場者数は<strong>1,500名をゆうに超える大盛況</strong>！</p>
+    <div class="lead-note">
+      ※用意していた公式ガイドマップ1,500部が途中で足りなくなりそうになり、配布を1家族1部などに制限した時間帯もあったほど、校内は一日中温かい熱気に包まれていました。
+    </div>
+    <p>「手作りの温もりと、生徒たちの心に残る思い出を」——そんな願いが結実した、熱狂と感動の一日をフォトレポートでお届けします。</p>
+
+    <div class="swipe-hint">
+      <span>📸 開場前〜ウェルカム装飾ギャラリー（全6枚）</span>
+      <span>← 横にスワイプ →</span>
+    </div>
+    <div class="photo-strip">
+      <figure class="photo-figure">
+        <img src="images/report_web/img_02_sky.jpg" alt="快晴の青空と開場時の校舎" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>澄み渡る秋晴れのもと、いよいよ東風祭が開幕！</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_02_welcome_mascot.jpg" alt="東風くんたちお迎え準備万端" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>東風くんたちもお迎え準備万端！</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_23_rotary.jpg" alt="ロータリーと昇降口のウェルカム装飾" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>ロータリーから昇降口へ続く華やかな装飾</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_23_entrance.jpg" alt="昇降口のウェルカム装飾" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>一歩足を踏み入れるとワクワクが広がる昇降口</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_23_mascot_papa.jpg" alt="東風くんと東風パパ" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>東風くん＆東風パパが笑顔でお出迎え</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_23_guidemap.jpg" alt="公式ガイドマップ" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>1,500部がほぼ完配した手作り公式ガイドマップ</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数字で振り返る -->
+  <section class="section-card" id="sec-numbers">
+    <h2 class="sec-title">📊 数字で振り返る「東風祭」</h2>
+    <p>事後アンケートには、全校生徒・保護者から<strong>794名</strong>（有効回答789名）もの熱い声が届いています！</p>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">ご来場者数</div>
+        <div class="kpi-num">1,500名超</div>
+        <div class="kpi-sub">ガイドマップほぼ完配</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">全体満足度</div>
+        <div class="kpi-num">81.7%</div>
+        <div class="kpi-sub">普通含め94.1%が肯定評価</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">アンケート回答数</div>
+        <div class="kpi-num">794名</div>
+        <div class="kpi-sub">「来年も」の声 40件以上！</div>
+      </div>
+    </div>
+
+    <p style="font-weight:800; color:var(--primary); margin-bottom:8px;">🏆 特に心に残ったプログラム TOP 5（複数回答）</p>
+    <ul class="rank-list">
+      <li class="rank-item">
+        <div class="rank-head"><span>1位 🎆 記念打ち上げ花火</span><span class="rank-val">60.5%（480票）</span></div>
+        <div class="rank-bar-bg"><div class="rank-bar-fill" style="width:100%"></div></div>
+      </li>
+      <li class="rank-item">
+        <div class="rank-head"><span>2位 🎤 生徒有志によるステージ発表</span><span class="rank-val">46.5%（369票）</span></div>
+        <div class="rank-bar-bg"><div class="rank-bar-fill" style="width:77%"></div></div>
+      </li>
+      <li class="rank-item">
+        <div class="rank-head"><span>3位 🏀 宮崎早織先輩 トークセッション＆特別企画</span><span class="rank-val">31.7%（252票）</span></div>
+        <div class="rank-bar-bg"><div class="rank-bar-fill" style="width:52%"></div></div>
+      </li>
+      <li class="rank-item">
+        <div class="rank-head"><span>4位 🚚 キッチンカー出店</span><span class="rank-val">22.5%（179票）</span></div>
+        <div class="rank-bar-bg"><div class="rank-bar-fill" style="width:37%"></div></div>
+      </li>
+      <li class="rank-item">
+        <div class="rank-head"><span>5位 🎸 東風バンドの演奏（教員バンド）</span><span class="rank-val">22.2%（176票）</span></div>
+        <div class="rank-bar-bg"><div class="rank-bar-fill" style="width:36%"></div></div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- 第1部：オープニング・有志 -->
+  <section class="section-card" id="sec-part1">
+    <span class="part-badge">第1部 午前の部</span>
+    <h2 class="sec-title">🌟 生徒たちの情熱と個性が大爆発！</h2>
+
+    <h3 class="sub-title">1. 圧巻のオープニング！先生たちの「東風バンド」と「吹奏楽部」の熱演</h3>
+    <p>開会を告げるファンファーレとともに、体育館の熱気は一気に最高潮へ！トップバッターを務めたのは、なんと先生たちによる<strong>「東風バンド」</strong>。普段の真面目な授業風景からは想像もつかないアフロヘアーやノリノリの演奏、全力の「キセキ」に、生徒たちの歓声が地響きのように響き渡ります。「普段見られない先生たちの本気とギャップに感動！」「最初から盛り上がりすぎて鳥肌が立った！」と、これ以上ないスタートダッシュ。</p>
+
+    <div class="photo-grid-2">
+      <figure class="photo-figure">
+        <span class="blur-badge">要ぼかし確認</span>
+        <img src="images/report_web/img_03_band1.jpg" alt="東風バンド全体と盛り上がる体育館" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>体育館中が大歓声に包まれた「東風バンド」</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_03_band2.jpg" alt="東風バンド熱演" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>先生たちの全力パフォーマンスに会場大爆笑＆熱狂！</figcaption>
+      </figure>
+    </div>
+
+    <!-- インスタリンクカード①（幹部確認用） -->
+    <a href="https://www.instagram.com/reel/DfcpcmjTrNj/?utm_source=ig_web_copy_link" target="_blank" rel="noopener noreferrer" class="ig-card">
+      <div class="ig-icon">IG</div>
+      <div class="ig-body">
+        <div class="ig-tag">Instagram リール動画 <span class="ig-tag check-flag">※幹部確認用：掲載可否ご相談</span></div>
+        <div class="ig-title">🎸 東風バンド 演奏ムービー（1曲フル尺）</div>
+        <div class="ig-sub">実行委員メンバーのInstagramで当日の熱演を公開中 ↗</div>
+      </div>
+      <div class="ig-arrow">›</div>
+    </a>
+
+    <p>さらに文化祭を華やかに彩ったのは、第1部で2回公演を行った<strong>「吹奏楽部」</strong>の熱演！爽やかな「風になりたい」の演奏が青春の涙を誘い、話題のM!LK「爆裂愛してる」では、この日のために<strong>衣装まで手作りした部員たちがキレッキレのダンスパフォーマンス</strong>を披露。3人の顧問の先生方も指揮に、楽器演奏にと生徒と一体になって参加し、体育館中が手拍子と大歓声で揺れました。</p>
+
+    <div class="photo-grid-2">
+      <figure class="photo-figure">
+        <img src="images/report_web/img_04_brass1.jpg" alt="吹奏楽部公演 体育館全体" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>会場いっぱいの観客を魅了した吹奏楽部の生演奏</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <span class="blur-badge">要ぼかし確認</span>
+        <img src="images/report_web/img_05_brass_milk.jpg" alt="吹奏楽部 M!LK爆裂愛してる" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>手作り衣装で大盛り上がり！M!LK「爆裂愛してる」</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="sub-title">2. 多彩な才能が集結！【生徒有志ステージ 全8団体】</h3>
+    <p>限られた時間の中で自主練習を重ねてきた第1部の生徒有志8団体。一人ひとりの勇気と個性が、ステージ上で眩い輝きを放ちます。</p>
+
+    <div class="photo-grid-2">
+      <figure class="photo-figure">
+        <img src="images/report_web/img_06_yushi1.jpg" alt="生徒有志ステージ1" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>個性と情熱が弾けた生徒有志ステージ</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_06_yushi2.jpg" alt="生徒有志ステージ2" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>客席からの温かい手拍子と声援が一体に</figcaption>
+      </figure>
+    </div>
+
+    <div class="yushi-list">
+      <div class="yushi-item">
+        <div class="yushi-name">① ELECTRIC MONSTER</div>
+        <p class="yushi-desc">伸びやかな歌声と元気な英語で会場を一気に引き込んだ、素晴らしいオープニング！</p>
+      </div>
+      <div class="yushi-item">
+        <div class="yushi-name">② ORANGE RANGEでチン♩</div>
+        <p class="yushi-desc">1年6組の有志9人によるステージの協奏！あいみょんの「マリーゴールド」や「銀河鉄道の夜」など多彩な楽曲を表現。</p>
+      </div>
+      <div class="yushi-item">
+        <div class="yushi-name">③ R &amp; T</div>
+        <p class="yushi-desc">多忙な2人が合わせた時間はわずか3時間！ミセスの「ダーリン」をバイオリンとピアノの超絶技巧セッションで奏で、会場全体が息を呑む一幕に。</p>
+      </div>
+      <div class="yushi-item">
+        <div class="yushi-name">④ Spark</div>
+        <p class="yushi-desc">難しい楽曲を、キレのあるダンスとともに熱唱！準備に250時間以上かけた本気が会場に伝わり、観客の心を震わせました！</p>
+      </div>
+      <div class="yushi-item">
+        <div class="yushi-name">⑤ ＝Rikujo♡</div>
+        <p class="yushi-desc">身の回りにある使えるものを工夫して組み合わせた、中学生らしい柔軟な発想と工夫が詰まったパフォーマンス！</p>
+      </div>
+      <div class="yushi-item">
+        <div class="yushi-name">⑥ 三年でございます</div>
+        <p class="yushi-desc">リアルと映像を組み合わせたハイブリッド演出でみんなのハートをわしづかみ！受験勉強の合間に今しかできないことへ全力投球する先輩の姿が最高に素敵。</p>
+      </div>
+      <div class="yushi-item">
+        <div class="yushi-name">⑦ バレー部</div>
+        <p class="yushi-desc">「可愛くてごめん」を全力パフォーマンス！チームの団結力と「何事にも全力で挑む」バレー部の良さが爆発し、会場中が割れんばかりの手拍子と大爆笑の渦に！</p>
+      </div>
+      <div class="yushi-item">
+        <div class="yushi-name">⑧ ＩＶ</div>
+        <p class="yushi-desc">身体のすべてを味方につけた渾身のパフォーマンス！会場のボルテージが爆上がりし、「すげえ、文化祭なめてた！」という歓声があちこちから湧き上がる圧巻のステージ。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 文化部・9組・地域企画 -->
+  <section class="section-card" id="sec-culture">
+    <span class="part-badge">第1部 体験・展示・地域コラボ</span>
+    <h2 class="sec-title">🧪 文化部＆9組の晴れ舞台、そして地域の笑顔！</h2>
+
+    <h3 class="sub-title">3. 文化部＆9組の晴れ舞台！手作りの温もりあふれる体験・展示</h3>
+    <p>普段なかなかスポットが当たりにくい文化部が、この日の主役として大活躍！顧問の先生方からも「生徒たちが主役になれる舞台を作っていただけて本当に嬉しかった」と喜びの声が上がっています。</p>
+
+    <ul class="clean-list">
+      <li><strong>理科部：</strong>スライム作りや「G加速機」「信号機反応」など、小学生や保護者が詰めかけ終日大盛況！部員たちが丁寧に解説する姿に頼もしい成長が光る。</li>
+      <li><strong>茶道部：</strong>午前はお抹茶とお菓子で初々しく丁寧なおもてなし。午後は全員で鳥肌が立つほど息の合った「カップス」を披露し、会場から惜しみない拍手が湧き起こる。</li>
+      <li><strong>美術部：</strong>東中の歴史を描いたアニメーション作品（1年）や美術部ラジオトーク（2年）、最後は手作りの仮面作品を身につけた華やかなステージウォークと、予想を超えるクリエイティブな表現で会場を魅了！</li>
+      <li><strong>9組（特別支援学級）：</strong>心を込めて丁寧に仕上げられた作品展示。多くの来場者が足を止め、「本当に素晴らしい」と温かい賛辞が次々と寄せられる。</li>
+    </ul>
+
+    <div class="photo-grid-2">
+      <figure class="photo-figure">
+        <span class="blur-badge">要ぼかし確認</span>
+        <img src="images/report_web/img_07_sci1.jpg" alt="理科部 体験実験ブース1" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>理科部の実験ブースは終日大盛況の嵐！</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <span class="blur-badge">要ぼかし確認</span>
+        <img src="images/report_web/img_07_sci2.jpg" alt="理科部 体験実験ブース2" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>子どもたちに丁寧に説明する頼もしい理科部員</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_08_tea1.jpg" alt="茶道部 お茶席体験" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>初々しいおもてなしが素敵だった茶道部のお茶体験</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_08_tea_cups.jpg" alt="茶道部 カップス" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>鳥肌が立つほど息ぴったり！茶道部の「カップス」</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_09_art_mask.jpg" alt="美術部 仮面ウォーク" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>クリエイティブが炸裂した美術部の仮面ステージウォーク</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_09_art_9kumi.jpg" alt="美術部・9組の作品展示" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>温もりとこだわりが詰まった美術部・9組の作品展示</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="sub-title">4. 地域とともにパワーアップ！温かな地域企画・東中推し部屋・書楽コラボ</h3>
+    <p>校内各所では、地域の皆さまのご協力によってさらにパワーアップした、80周年ならではの特別な企画が展開されました。</p>
+
+    <ul class="clean-list">
+      <li><strong>地域の有志団体の皆さま（オカリナ等の演奏・人形劇・紙芝居）：</strong>本格的なオカリナ演奏の澄んだ音色や、子どもたちを夢中にさせた人形劇・紙芝居。「外部の方のオカリナ演奏が聞けて心が温まった」という生徒の声も届き、学校と地域が世代を超えて笑顔でつながるひとときに！</li>
+      <li><strong>東中推し部屋：</strong>東中の歴史や魅力を再発見する空間。モニターでは本校卒業生である<strong>日本テレビアナウンサー・伊藤遼先輩</strong>と、<strong>女子サッカー元日本代表・木下桃香先輩</strong>からのサプライズお祝いメッセージ動画を放映！温かいエールに生徒たちも大感激。</li>
+      <li><strong>ブックデポ書楽コラボ：</strong>図書委員会・生徒会と地元書店「ブックデポ書楽」がタッグを組み、「東中生のおすすめ本ランキング」特設コーナーを展開。</li>
+      <li><strong>キッチンカー・PTAおにぎり販売＆中庭ストリートピアノ・お絵描き：</strong>売り切れ続出の大人気だったキッチンカーや手作り看板が温かなPTAおにぎり販売、音色が響く中庭ストリートピアノにお絵描きゾーン。いつもと違う学校の風景に、あちこちで弾ける笑顔。</li>
+    </ul>
+
+    <div class="photo-grid-3">
+      <figure class="photo-figure">
+        <img src="images/report_web/img_10_local1.jpg" alt="地域有志企画1" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>心温まる地域有志団体のステージ</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_10_local2.jpg" alt="地域有志企画2" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>世代を超えて笑顔が広がる時間</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_10_local3.jpg" alt="地域有志企画3" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>子どもたちが夢中になった地域企画</figcaption>
+      </figure>
+    </div>
+
+    <div class="swipe-hint">
+      <span>📸 推し部屋・書楽・キッチンカー・中庭ギャラリー（全8枚）</span>
+      <span>← 横にスワイプ →</span>
+    </div>
+    <div class="photo-strip">
+      <figure class="photo-figure">
+        <span class="blur-badge">要ぼかし確認</span>
+        <img src="images/report_web/img_11_oshi1.jpg" alt="東中推し部屋 デコレーション" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>みんなで作る「東中推し部屋」</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <span class="blur-badge">要ぼかし確認</span>
+        <img src="images/report_web/img_11_oshi2.jpg" alt="東中推し部屋 フォトスポット" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>笑顔が集まった推し部屋フォトスポット</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_12_shogaku.jpg" alt="ブックデポ書楽コラボ" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>地元書店「ブックデポ書楽」コラボ特設コーナー</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_12_kitchen1.jpg" alt="キッチンカー大行列" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>お祭りムード満点！大行列のキッチンカー</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_12_kitchen2.jpg" alt="キッチンカー売り切れ続出" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>大好評で売り切れ続出！</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_23_onigiri.jpg" alt="PTAおにぎり販売手作り看板" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>温もりあふれるPTAおにぎり販売＆手作り看板</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_12_piano.jpg" alt="中庭ストリートピアノ" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>心地よい音色が響いた中庭ストリートピアノ</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_12_drawing.jpg" alt="中庭お絵描きゾーン" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>自由な発想が花開いた中庭お絵描きゾーン</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 特別企画：小学生バスケクリニック -->
+  <section class="section-card" id="sec-clinic">
+    <span class="part-badge accent">特別企画 地域連携</span>
+    <h2 class="sec-title">🏀 未来のプレーヤーたちへ！宮崎早織先輩「小学生バスケットボールクリニック」</h2>
+
+    <p>第2部の開会に先立ち、体育館では与野東地区のミニバスチームなど地域の小学生たちを招いた<strong>「宮崎早織先輩 バスケットボールクリニック」</strong>を開催！</p>
+    <p>当日は本校の<strong>女子バスケットボール部の生徒たち</strong>も運営のお手伝いとして駆けつけ、憧れのオリンピアンと一緒に小学生をサポート。宮崎先輩は子どもたちの表情を見ながら、「まずはバスケを心から楽しむこと、基本を大切にすること」を満面の笑顔で熱心に指導してくださいました。</p>
+
+    <div class="swipe-hint">
+      <span>📸 クリニック・メモリアルギャラリー（全12枚）</span>
+      <span>← 横にスワイプして見る →</span>
+    </div>
+    <div class="photo-strip">
+      <figure class="photo-figure"><img src="images/report_web/img_13_clinic_01.jpg" alt="一生の宝物になった記念の1日" loading="lazy" decoding="async" onclick="openLightbox(this)"><figcaption>一生の宝物になった記念の1日（1/12）</figcaption></figure>
+      <figure class="photo-figure"><img src="images/report_web/img_13_clinic_08.jpg" alt="プロの動きを間近で体感！" loading="lazy" decoding="async" onclick="openLightbox(this)"><figcaption>プロの動きを間近で体感！（2/12）</figcaption></figure>
+      <figure class="photo-figure"><img src="images/report_web/img_13_clinic_09.jpg" alt="真剣に挑戦" loading="lazy" decoding="async" onclick="openLightbox(this)"><figcaption>真剣に挑戦（3/12）</figcaption></figure>
+      <figure class="photo-figure"><img src="images/report_web/img_13_clinic_10.jpg" alt="オリンピアンはやっぱり違う！" loading="lazy" decoding="async" onclick="openLightbox(this)"><figcaption>オリンピアンはやっぱり違う！（4/12）</figcaption></figure>
+      <figure class="photo-figure"><img src="images/report_web/img_13_clinic_02.jpg" alt="憧れの先輩と一緒にラン！" loading="lazy" decoding="async" onclick="openLightbox(this)"><figcaption>憧れの先輩と一緒にラン！（5/12）</figcaption></figure>
+      <figure class="photo-figure"><img src="images/report_web/img_13_clinic_03.jpg" alt="たくさんのハイタッチに感激" loading="lazy" decoding="async" onclick="openLightbox(this)"><figcaption>たくさんのハイタッチに感激（6/12）</figcaption></figure>
+      <figure class="photo-figure"><img src="images/report_web/img_13_clinic_04.jpg" alt="真剣な眼差しでとりくむ子どもたち" loading="lazy" decoding="async" onclick="openLightbox(this)"><figcaption>真剣な眼差しでとりくむ子どもたち（7/12）</figcaption></figure>
+      <figure class="photo-figure"><img src="images/report_web/img_13_clinic_05.jpg" alt="みんなで声を掛け合って" loading="lazy" decoding="async" onclick="openLightbox(this)"><figcaption>みんなで声を掛け合って（8/12）</figcaption></figure>
+      <figure class="photo-figure"><img src="images/report_web/img_13_clinic_06.jpg" alt="憧れの先輩と笑顔あふれるひととき" loading="lazy" decoding="async" onclick="openLightbox(this)"><figcaption>憧れの先輩と笑顔あふれるひととき（9/12）</figcaption></figure>
+      <figure class="photo-figure"><img src="images/report_web/img_13_clinic_11.jpg" alt="女バスのお姉さんたちも大活躍！" loading="lazy" decoding="async" onclick="openLightbox(this)"><figcaption>女バスのお姉さんたちも大活躍！（10/12）</figcaption></figure>
+      <figure class="photo-figure"><img src="images/report_web/img_13_clinic_12.jpg" alt="バスケってやっぱり楽しい！" loading="lazy" decoding="async" onclick="openLightbox(this)"><figcaption>バスケってやっぱり楽しい！（11/12）</figcaption></figure>
+      <figure class="photo-figure"><img src="images/report_web/img_13_clinic_07.jpg" alt="一緒になって真剣に楽しんでくださった大先輩" loading="lazy" decoding="async" onclick="openLightbox(this)"><figcaption>一緒になって真剣に楽しんでくださった大先輩（12/12）</figcaption></figure>
+    </div>
+
+    <ul class="clean-list">
+      <li>「特別プログラムに参加した小学生の娘も、とても楽しかったと言っています。貴重な機会をありがとうございました！」（保護者）</li>
+      <li>「宮崎選手のバスケクリニックで、宮崎選手のスキルや体幹などにたくさん驚かされました！」（生徒）</li>
+      <li>「女バスでクリニックのお手伝いをしました。楽しかった‼︎‼︎‼︎」（女子バスケ部員）</li>
+    </ul>
+  </section>
+
+  <!-- 第2部：吹奏楽ドラクエ・ダンス部・宮崎先輩 -->
+  <section class="section-card" id="sec-part2">
+    <span class="part-badge">第2部 記念式典・特別プログラム</span>
+    <h2 class="sec-title">🌟 世界の頂点から母校へ！宮崎早織先輩 凱旋スペシャル</h2>
+    <p>午後の第2部は、生徒会メンバーによる堂々とした司会進行のもと、会場全体が温かな空気に包まれて幕を開けます。</p>
+
+    <h3 class="sub-title">🎺 吹奏楽部によるオープニング：東京五輪のファンファーレ！</h3>
+    <p>第2部のオープニングを飾ったのは、第1部でも素晴らしい熱演を届けてくれた<strong>吹奏楽部</strong>！宮崎早織先輩の母校凱旋にちなみ、<strong>東京オリンピックの開会式で鳴り響いたあの名曲『ドラゴンクエスト（序曲）のテーマ』</strong>をサプライズ演奏。オリンピアンを歓迎する壮大なファンファーレに、体育館中が鳥肌と熱気に包まれました。</p>
+
+    <figure class="photo-figure" style="margin:14px 0 20px;">
+      <img src="images/report_web/img_14_brass_p2.jpg" alt="第2部オープニング 吹奏楽部" loading="lazy" decoding="async" onclick="openLightbox(this)">
+      <figcaption>東京五輪のファンファーレ「ドラクエ」で幕開け！会場中が鳥肌に</figcaption>
+    </figure>
+
+    <h3 class="sub-title">💃 圧巻のパフォーマンス！この日のために結成された「ダンス部」</h3>
+    <p>吹奏楽部のファンファーレに続いてステージへ登場したのは、この日のために学年を超えて結成された<strong>総勢30名の「ダンス部」</strong>！2人の先生と生徒リーダーを中心に<strong>約2ヶ月半</strong>、テスト期間や休み時間を削って振り付け動画を作り合い、一から構成を練り上げて迎えた本番。中学生とは思えないプロ顔負けのキレと迫力、そして仲間との圧倒的な一体感で会場のボルテージを一気に最高潮へ引き上げ、宮崎先輩を熱く迎え入れます！</p>
+
+    <div class="photo-grid-2">
+      <figure class="photo-figure">
+        <img src="images/report_web/img_15_dance1.jpg" alt="ダンス部1" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>学年を超えた総勢30名の圧巻パフォーマンス！</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_15_dance2.jpg" alt="ダンス部2" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>約2ヶ月半の努力が結実した最高の一体感</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="sub-title">🎤 笑いと感動、そして涙……宮崎早織先輩のトークセッション</h3>
+    <p>世界の第一線で戦うトップアスリートでありながら、登壇した宮崎先輩はどこまでも自然体で温かい「東中の大先輩」。</p>
+
+    <div class="photo-grid-2">
+      <figure class="photo-figure">
+        <span class="blur-badge">要ぼかし確認</span>
+        <img src="images/report_web/img_16_miyazaki_smile.jpg" alt="宮崎早織先輩の笑顔" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>満面の笑顔で後輩たちに寄り添う宮崎早織先輩</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_17_miyazaki_talk.jpg" alt="宮崎先輩トークセッション" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>一言一言を真剣な眼差しで受け止める全校生徒</figcaption>
+      </figure>
+    </div>
+
+    <p>トークセッションの幕開けは、会場をドッと沸かせた中学時代のぶっちゃけエピソードから。</p>
+    <div class="talk-quote">
+      「部活はバスケの練習というより一生外周を走らされる日々でした（笑）。見えなくなるところで歩いたり、走るのが嫌すぎて<strong>近くの西友（SEIYU）の試食コーナーに逃げ込んだことも</strong>！汗をかいてないと怒られるから水道で顔を濡らして『めっちゃ走りました！』って顔をして戻ったり（笑）」
+    </div>
+    <p>先輩のお茶目な告白に体育館中が大爆笑と拍手に包まれ、一気に距離が縮まります。しかし、そこから語られた言葉は、日々悩みや不安を抱える中学生たちの心に深く、優しく寄り添うものばかり。</p>
+
+    <p>勉強や部活で結果が出ない時のモチベーションの保ち方を尋ねられると、<strong>「私の人生にモチベーションは必要ありません」</strong>ときっぱり。「毎日やる気満々で生きられる人なんていない。苦しくて進めない日も、落ち込んで泣き続ける日もある。そんな時に無理にモチベーションを求めず、<strong>『今日は私が頑張れる範囲でやってみよう』</strong>と思えることが、一番自分らしく楽に生きられるコツです」と優しく語りかけます。</p>
+
+    <p>続いてキャリア最大の挫折として明かされたのは、日本中が熱狂した東京五輪での銀メダル獲得の裏側。「オリンピックが終わった後、チームに貢献できなかったと自分を責め続け、実家に帰ってお母さんのご飯を食べながら悔しくて大号泣しました。でもそこで学んだのは、<strong>上手くいく時もいかない時もあるのが人生の醍醐味</strong>だということ。お父さんでもお母さんでも友達でもなく、<strong>自分が一番、自分を大切にしてあげないと幸せは感じられない。『できないことがあっても、私はこれでも価値がある。素晴らしいんだ』</strong>と認めてあげることが何より大切です」</p>
+
+    <p>そして最後に、未来へ羽ばたく東中生へ贈られた魂のメッセージ。</p>
+    <div class="talk-quote">
+      <strong>「何かを成し遂げないと価値がないなんてことは絶対にありません。生きているだけで素晴らしい。学校へ行けること、ご飯が食べられること、応援してくれる人がいること、その当たり前の日常が皆さんを作っています。夢は必ず叶います。自分のペースで無理なく、人生を楽しんで進んでいってください！」</strong>
+    </div>
+
+    <div class="talk-summary">
+      <strong>💬 トークセッションを振り返って：</strong><br>
+      雲の上のオリンピアンではなく、かつて同じ校舎で笑い、悩み、走り抜けた「東中の先輩」だからこそ届いた言葉たち。失敗を恐れず、自分を肯定し、今を大切に生きること——。宮崎先輩が授けてくださった温かい勇気は、生徒たちの心に一生消えない宝物として深く刻まれました。
+    </div>
+
+    <h3 class="sub-title">🏀 体育館が揺れた「3ポイントシュート対決」！</h3>
+    <p>生徒代表、そして先生チームとのシュート対決では、宮崎先輩の美しいシュートに大歓声！そして<strong>校長先生が見事にシュートを決めた瞬間</strong>、体育館が揺れるほどの大熱狂が巻き起こります。伝説の瞬間を動画でもぜひご覧ください！</p>
+
+    <!-- 動画①：校長先生シュート（約8秒・音声付き） -->
+    <div class="video-card">
+      <video controls playsinline preload="metadata" poster="images/report_web/vid_18_shoot_poster.jpg">
+        <source src="images/report_web/vid_18_shoot.mp4" type="video/mp4">
+        お使いのブラウザは動画再生に対応していません。
+      </video>
+      <div class="video-caption">🎬 <strong>【動画・約5秒】校長先生、奇跡のシュート成功の瞬間！</strong>（※タップで再生・音声あり）</div>
+    </div>
+
+    <figure class="photo-figure" style="margin:12px 0 20px;">
+      <img src="images/report_web/img_18_shoot_highfive.jpg" alt="校長先生シュート後のハイタッチ" loading="lazy" decoding="async" onclick="openLightbox(this)">
+      <figcaption>見事シュートを決めた校長先生と宮崎先輩の熱いハイタッチ！</figcaption>
+    </figure>
+
+    <h3 class="sub-title">💝 有志保護者による「お・か・え・り」の垂れ幕と、温かいエピソード</h3>
+    <p>ステージ上に掲げられた、有志保護者の皆さんが工夫を凝らして手作りした大きな<strong>「お・か・え・り」の垂れ幕</strong>。進行の都合で当初のタイミングで下ろせず、「宮崎先輩に見てもらえたかな…」と装飾チームは少し心配していましたが、なんと後日、<strong>宮崎先輩ご本人の公式Instagramにその垂れ幕の写真が嬉しそうにアップ</strong>されるという嬉しいサプライズ！</p>
+    <p>さらにマネジメント担当の方からも、「宮崎本人もしっかりと垂れ幕を目にしており、温かいお心遣いに深く心を打たれていました。子どもたちの笑顔や大歓声から、自分自身のほうがたくさんの力をもらったと大変嬉しそうに話していました」と温かい声が届き、装飾チーム一同、胸がいっぱいに。母校と先輩の心が温かく通じ合った、忘れられないエピソードとなりました。</p>
+
+    <figure class="photo-figure" style="max-width:440px; margin:14px auto;">
+      <span class="blur-badge">要ぼかし確認</span>
+      <img src="images/report_web/img_19_miyazaki_banner.jpg" alt="宮崎早織先輩とおかえり垂れ幕" loading="lazy" decoding="async" style="aspect-ratio:auto;" onclick="openLightbox(this)">
+      <figcaption>体育館の温かい歓迎に笑顔を見せる宮崎早織先輩</figcaption>
+    </figure>
+
+    <!-- インスタリンクカード②（宮崎先輩公式Instagram） -->
+    <a href="https://www.instagram.com/p/Dfdfme_Emn9/?utm_source=ig_web_copy_link" target="_blank" rel="noopener noreferrer" class="ig-card">
+      <div class="ig-icon">IG</div>
+      <div class="ig-body">
+        <div class="ig-tag">Instagram 公式投稿</div>
+        <div class="ig-title">🏀 宮崎早織選手 公式Instagram（母校凱旋＆「お・か・え・り」垂れ幕）</div>
+        <div class="ig-sub">宮崎先輩ご本人が温かい写真とともに投稿してくださいました ↗</div>
+      </div>
+      <div class="ig-arrow">›</div>
+    </a>
+  </section>
+
+  <!-- フィナーレ：花火 -->
+  <section class="section-card" id="sec-hanabi">
+    <span class="part-badge night">フィナーレ</span>
+    <h2 class="sec-title">🎆 夜空に咲いた80周年の奇跡！校庭記念花火</h2>
+
+    <p>夕暮れ時、全校生徒の手元で光る色とりどりのサイリウムが、グラウンドに巨大な「80」の光を描き出します。</p>
+    <p>そして、ご来賓の<strong>さいたま市教育長・竹居秀子様</strong>による温かく力強いカウントダウンとともに——。<br><strong style="font-size:18px; color:var(--accent);">「ドォォォーーン！！」</strong></p>
+    <p>秋の澄んだ夜空を切り裂く轟音と、校庭の真上いっぱいに広がる特大の打ち上げ花火！「うわぁぁぁー！！」「すごーーい！！」生徒、先生、保護者、地域の方々が肩を並べ、夜空を見上げてこぼした歓声と笑顔。「学校で友達とこんな本格的な花火が見られるなんて」「一生忘れない青春の思い出になった」——全員の胸に深く刻まれる、感動のフィナーレ。</p>
+
+    <div class="photo-grid-2">
+      <figure class="photo-figure">
+        <img src="images/report_web/img_20_psyllium.jpg" alt="サイリウムアート80" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>夕闇のグラウンドに輝いた全校生徒のサイリウム</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_21_hanabi.jpg" alt="校庭の記念打ち上げ花火" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>秋の夜空いっぱいに大輪の花を咲かせた80周年記念花火！</figcaption>
+      </figure>
+    </div>
+
+    <!-- 動画②：竹居教育長様カウントダウンからの花火（34秒・音声付き） -->
+    <div class="video-card">
+      <video controls playsinline preload="metadata" poster="images/report_web/img_21_hanabi.jpg">
+        <source src="images/report_web/vid_21_hanabi.mp4" type="video/mp4">
+        お使いのブラウザは動画再生に対応していません。
+      </video>
+      <div class="video-caption">🎆 <strong>【動画・約34秒】竹居秀子教育長様のカウントダウンからの記念打ち上げ花火！</strong>（※タップで再生・歓声＆花火の生音入り）</div>
+    </div>
+  </section>
+
+  <!-- 舞台裏のヒーローたち -->
+  <section class="section-card" id="sec-heroes">
+    <span class="part-badge accent">メイキング・舞台裏</span>
+    <h2 class="sec-title">🤝 舞台裏のヒーローたち：手作りの温もりを支えた皆さま</h2>
+
+    <p>表舞台で生徒たちが思いきり輝き、1,500名を超える来場者が安心して一日を楽しめたのは、前日準備や当日朝早くから会場設営、校内装飾、受付、誘導、安全見守りに奔走してくださった<strong>保護者サポーター・PTA・実行委員・生徒会・教職員・地域の皆さま</strong>の存在があったからこそ。「子どもたちの笑顔のために」と汗を流しながら笑い合う大人たちと生徒たちの温かい背中こそ、東風祭の何よりの魅力でした。</p>
+
+    <div class="swipe-hint">
+      <span>📸 準備・舞台裏の笑顔ギャラリー（全7枚）</span>
+      <span>← 横にスワイプ →</span>
+    </div>
+    <div class="photo-strip">
+      <figure class="photo-figure">
+        <img src="images/report_web/img_22_supporter1.jpg" alt="保護者サポーターの皆さん" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>笑顔で支えてくださった保護者サポーターの皆さま</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_22_prep.jpg" alt="当日の会場準備" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>朝早くから会場設営に奔走！</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_22_decor_setup.jpg" alt="装飾設置作業" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>心を込めて装飾を設置するチーム</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <span class="blur-badge">要ぼかし確認</span>
+        <img src="images/report_web/img_22_decor_mtg.jpg" alt="装飾チーム打ち合わせ" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>事前から何度も重ねた装飾チームの打ち合わせ</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_22_handmade.jpg" alt="手作りの準備物" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>一つひとつに想いが込められた手作りの品々</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_22_exec.jpg" alt="PTA執行部・実行委員" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>縁の下の力持ち！執行部・実行委員の皆さま</figcaption>
+      </figure>
+      <figure class="photo-figure">
+        <img src="images/report_web/img_22_seitokai.jpg" alt="生徒会メンバー" loading="lazy" decoding="async" onclick="openLightbox(this)">
+        <figcaption>企画から当日の司会進行まで大活躍した生徒会！</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- みんなの生の声 -->
+  <section class="section-card" id="sec-voices">
+    <h2 class="sec-title">💬 アンケートに寄せられた「みんなの生の声」</h2>
+    <p>生徒・有志・ダンス部・保護者・教職員の皆さまから届いた、心温まるメッセージの一部をご紹介します。</p>
+
+    <div class="voice-card">
+      「中学校生活で文化祭を経験できて本当に嬉しかった。花火が想像より大きくて友達と叫びました。この行事を通して、東中のことが一段と好きになりました！」
+      <span class="voice-meta">― 生徒</span>
+    </div>
+    <div class="voice-card">
+      「発表が終わって飲食コーナーで相方とたこ焼きを食べていたら、近くに座っていた地域の人が『歌ってた子だよね！』と声をかけてくれました。ちゃんと見てくれていたんだなと思い、地域の人は温かいなと感じました。自分の力で人を楽しませる経験ができて本当によかったです！」
+      <span class="voice-meta">― 生徒有志</span>
+    </div>
+    <div class="voice-card">
+      「30人のダンス部を仕切って良いのか最初は不安でしたが、先生方やみんなが一生懸命練習してくれて、練習を重ねるごとにみんなの笑顔が増えていくのが本当に嬉しく、心の支えになりました。最後の追い込みにみんながしっかりついてきてくれて心強かったです。貴重な体験をありがとうございました！」
+      <span class="voice-meta">― ダンス部リーダー</span>
+    </div>
+    <div class="voice-card">
+      「有志ステージの熱気、先生バンドの温かさ、そして校庭の花火。思春期の子どもたちが恥ずかしがらずに全力で楽しんでいる姿に、親として涙が出ました。企画・運営してくださった皆さまに心から感謝申し上げます。」
+      <span class="voice-meta">― 一般保護者</span>
+    </div>
+
+    <div id="more-voices" class="more-voices">
+      <div class="voice-card">
+        「有志のダンスやバンド、先生たちの東風バンドが最高に面白くてかっこよかった！文化祭の準備をたくさんしてくれたおかげです。東中初めての文化祭に参加できて本当によかったです！」
+        <span class="voice-meta">― 生徒</span>
+      </div>
+      <div class="voice-card">
+        「宮崎先輩のお話を聞いて、自分にも活かせることがたくさんありました。『生きているだけで素晴らしい』という言葉に救われました。」
+        <span class="voice-meta">― 生徒</span>
+      </div>
+      <div class="voice-card">
+        「練習を重ねるなかで思うようにいかないことも多く、当日の朝までずっと不安でした。それでも好きなことに本気で取り組み、一つの目標に向かって努力する達成感を感じました。周りの人から褒めてもらえて、自分に少し自信を持てるようになりました！」
+        <span class="voice-meta">― 生徒有志</span>
+      </div>
+      <div class="voice-card">
+        「学年・年齢関係なく総勢30人のみんなとここまで本気で踊れてすごい体験になりました！先輩がテスト期間や休み時間を削ってまで分かりやすい練習動画を作ってくれて感謝しかないです。これからも最後まであきらめない心と仲間との絆を忘れずにいたいです！」
+        <span class="voice-meta">― ダンス部メンバー</span>
+      </div>
+      <div class="voice-card">
+        「茶道部としてお茶体験やカップスのステージ発表をしました。準備期間も含めて仲間と団結できて本当に楽しかった！叶わない夢かもしれないけれど、来年もやりたいです！」
+        <span class="voice-meta">― 茶道部員</span>
+      </div>
+      <div class="voice-card">
+        「吹奏楽部の演奏をみんなが真剣に聴いてくれて嬉しかった。花火を友達と見られて最高の思い出になりました。」
+        <span class="voice-meta">― 吹奏楽部員</span>
+      </div>
+      <div class="voice-card">
+        「理科部や茶道部など、普段なかなか見られない文化部の活躍が見られて感動しました。こんな素敵な文化祭、1回限りなんてもったいない！4年に1度でも続けてほしいです。」
+        <span class="voice-meta">― 一般保護者</span>
+      </div>
+      <div class="voice-card">
+        「生徒にはもちろん、保護者にとっても地域にとっても、教職員にとっても本当に素晴らしい一日でした。心より感謝申し上げます。」
+        <span class="voice-meta">― 教職員</span>
+      </div>
+    </div>
+
+    <button type="button" id="voice-toggle-btn" class="toggle-btn" onclick="toggleVoices()">💬 他の感動の声をもっと見る（残り8件）＋</button>
+  </section>
+
+  <!-- 結びに -->
+  <section class="section-card closing-box">
+    <h2 class="sec-title">🌸 結びに：80年の伝統を受け継ぎ、未来へ</h2>
+    <p>日々勉強や部活に忙しい現代の中学生に、前例のない挑戦を楽しんでもらえるのだろうか——。準備を始めた当初はそんな不安が大きく、どこか手探りで慎重なスタートでした。</p>
+    <p>しかし、有志ステージやダンス部へ手を挙げてくれた生徒たちは、大人の想定をはるかに超える人数に。校内に「ワクワク・ソワソワ」と期待が広がっていくのを目の当たりにするたび、支える大人たちの本気度も日に日に増していきました。効率やタイパが重視される時代だからこそ、あえて身体を張り、時間と手間を惜しまず注ぎ込んだことで生まれた、かけがえのない体験と空間。みんなの情熱が重なり合い、まさに「全員で創り上げた一日」でした。</p>
+    <p style="margin-bottom:0;">開催にあたり温かく背中を押し続けてくださった井上会長をはじめとする実行委員の皆さま、校長先生をはじめとする教職員の皆さま、PTA・保護者サポーター・地域の皆さま、そして最高の笑顔で主役となってくれた全校生徒の皆さんに、心より深く御礼申し上げます。この日灯した情熱と絆の光が、与野東中学校の未来を明るく照らし続けることを願っています。本当にありがとうございました！！</p>
+
+    <div class="footer-sign">
+      <strong>さいたま市立与野東中学校 創立80周年記念事業実行委員会</strong><br>
+      ※本特設サイトは2026年12月上旬をもちまして公開終了・アーカイブ予定です。
+    </div>
+  </section>
+
+</main>
+
+<!-- 右下フローティング「目次へ」ボタン -->
+<a href="#toc" class="floating-toc-btn" aria-label="目次へ戻る">📑 目次へ</a>
+
+<!-- 超軽量ライトボックス（写真タップ拡大用） -->
+<div id="lightbox" onclick="closeLightbox()">
+  <button type="button" id="lightbox-close" aria-label="閉じる">×</button>
+  <img id="lightbox-img" src="" alt="">
+  <div id="lightbox-cap"></div>
+</div>
+
+<script>
+  // 合言葉認証（本番公開時はこの認証ブロックを削除）
+  (function() {
+    var KEY = 'kochisai_preview_ok';
+    if (sessionStorage.getItem(KEY) === '1') {
+      document.getElementById('auth-overlay').style.display = 'none';
+    }
+    var inp = document.getElementById('auth-pass');
+    if (inp) {
+      inp.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter') checkPass();
+      });
+    }
+    window.checkPass = function() {
+      var val = (document.getElementById('auth-pass').value || '').trim().toLowerCase();
+      if (val === 'yono80') {
+        sessionStorage.setItem(KEY, '1');
+        document.getElementById('auth-overlay').style.display = 'none';
+      } else {
+        document.getElementById('auth-err').textContent = '合言葉が違います。もう一度お試しください。';
+      }
+    };
+  })();
+
+  // 生の声 もっと見る開閉
+  function toggleVoices() {
+    var box = document.getElementById('more-voices');
+    var btn = document.getElementById('voice-toggle-btn');
+    var isOpen = box.classList.toggle('open');
+    btn.textContent = isOpen ? '▲ 閉じる' : '💬 他の感動の声をもっと見る（残り8件）＋';
+  }
+
+  // 写真タップ拡大
+  function openLightbox(img) {
+    var lb = document.getElementById('lightbox');
+    document.getElementById('lightbox-img').src = img.src;
+    var fig = img.closest('figure');
+    var cap = fig && fig.querySelector('figcaption') ? fig.querySelector('figcaption').textContent : (img.alt || '');
+    document.getElementById('lightbox-cap').textContent = cap;
+    lb.classList.add('show');
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('show');
+  }
+</script>
+</body>
+</html>
